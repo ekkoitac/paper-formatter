@@ -1,0 +1,5 @@
+{
+  "name": "ThesisFormatter - 毕业论文智能排版助手",
+  "description": "专为大学生设计的毕业论文Word排版工具，支持学校模板识别、目录生成、参考文献格式化及自动排版检查。",
+  "requestFramePermissions": []
+}
